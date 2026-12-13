@@ -111,7 +111,6 @@ private fun createOutputFiles() {
     File(buildPath, "shortNameMapping.json").writeText(shortNameMapping.toJsonString(prettyPrint = true))
 
     File(buildPath, ".nojekyll").createNewFile()
-    File(buildPath, "CNAME").writeText("chainid.network")
 }
 
 private fun doChecks(doRPCConnect: Boolean, doIconDownload: Boolean, verbose: Boolean) {
